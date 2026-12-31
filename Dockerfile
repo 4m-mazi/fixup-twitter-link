@@ -2,7 +2,7 @@
 
 FROM ghcr.io/jqlang/jq:1.7@sha256:12f998e5a6f3f6916f744ba6f01549f156f624b42f7564e67ec6dd4733973146 AS fetch-jq
 
-FROM quay.io/curl/curl-base:8.23.0@sha256:221b2a46e34554e89455e44498b51324f9aa17805414da444c02bc18989fe351 AS fetch-pnpm
+FROM quay.io/curl/curl-base:8.24.0@sha256:9af8492429c5c177cb210a5728b6fdfb7a0dd22c0087da159ecc2aa83528127a AS fetch-pnpm
 ENV SHELL="sh"
 ENV ENV="/tmp/env"
 ENV PNPM_HOME="/pnpm"
